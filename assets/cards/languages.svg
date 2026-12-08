@@ -11,41 +11,41 @@
     <clipPath id="sweep"><rect x="28" y="60" width="364" height="24"><animate attributeName="width" from="0" to="364" dur="1.2s" fill="freeze"/></rect></clipPath>
   </defs>
   <g clip-path="url(#barclip)"><rect x="28" y="66" width="364" height="12" fill="#1F2937"/><g clip-path="url(#sweep)">
-    <rect x="28.00" y="66" width="99.08" height="12" fill="#3FB950"/>
-    <rect x="127.08" y="66" width="77.55" height="12" fill="#F1E05A"/>
-    <rect x="204.63" y="66" width="60.88" height="12" fill="#E8A33D"/>
-    <rect x="265.51" y="66" width="54.22" height="12" fill="#F34B7D"/>
-    <rect x="319.73" y="66" width="44.59" height="12" fill="#E34C26"/>
-    <rect x="364.32" y="66" width="27.68" height="12" fill="#64748B"/>
+    <rect x="28.00" y="66" width="97.48" height="12" fill="#3FB950"/>
+    <rect x="125.48" y="66" width="79.01" height="12" fill="#F1E05A"/>
+    <rect x="204.49" y="66" width="59.90" height="12" fill="#E8A33D"/>
+    <rect x="264.39" y="66" width="53.35" height="12" fill="#F34B7D"/>
+    <rect x="317.74" y="66" width="47.02" height="12" fill="#E34C26"/>
+    <rect x="364.76" y="66" width="27.24" height="12" fill="#64748B"/>
   </g></g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;1" dur="0.90s" begin="0s" fill="freeze"/>
     <circle cx="33" cy="107" r="5" fill="#3FB950"/>
     <text x="46" y="112" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">C#</text>
-    <text x="200" y="112" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">27.2%</text>
+    <text x="200" y="112" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">26.8%</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.400;1" dur="1.00s" begin="0s" fill="freeze"/>
     <circle cx="223" cy="107" r="5" fill="#F1E05A"/>
     <text x="236" y="112" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">JavaScript</text>
-    <text x="390" y="112" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">21.3%</text>
+    <text x="390" y="112" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">21.7%</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.455;1" dur="1.10s" begin="0s" fill="freeze"/>
     <circle cx="33" cy="141" r="5" fill="#E8A33D"/>
     <text x="46" y="146" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">Java</text>
-    <text x="200" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">16.7%</text>
+    <text x="200" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">16.5%</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.500;1" dur="1.20s" begin="0s" fill="freeze"/>
     <circle cx="223" cy="141" r="5" fill="#F34B7D"/>
     <text x="236" y="146" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">C++</text>
-    <text x="390" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">14.9%</text>
+    <text x="390" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">14.7%</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.538;1" dur="1.30s" begin="0s" fill="freeze"/>
     <circle cx="33" cy="175" r="5" fill="#E34C26"/>
     <text x="46" y="180" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">HTML</text>
-    <text x="200" y="180" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">12.2%</text>
+    <text x="200" y="180" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">12.9%</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.571;1" dur="1.40s" begin="0s" fill="freeze"/>
     <circle cx="223" cy="175" r="5" fill="#64748B"/>
     <text x="236" y="180" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D1D9">Other</text>
-    <text x="390" y="180" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">7.6%</text>
+    <text x="390" y="180" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EDF3">7.5%</text>
   </g>
 </svg>
