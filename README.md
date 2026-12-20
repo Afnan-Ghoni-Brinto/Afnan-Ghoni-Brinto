@@ -75,6 +75,8 @@
 
 <div align="center"><img src="assets/sections/projects.svg" width="100%" alt="Projects"/></div>
 
+<!--PROJECTS:START-->
+<!-- Auto-generated daily by .github/workflows/update-readme.yml -->
 
 <table width="100%">
   <tr><td width="50%"><a href="https://github.com/Afnan-Ghoni-Brinto/ai-personal-assistant"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Afnan-Ghoni-Brinto&repo=ai-personal-assistant&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-personal-assistant" width="100%"/></a></td><td width="50%"><a href="https://github.com/Afnan-Ghoni-Brinto/AlgoVerse"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Afnan-Ghoni-Brinto&repo=AlgoVerse&theme=tokyonight&hide_border=true&border_radius=12" alt="AlgoVerse" width="100%"/></a></td></tr>
@@ -84,6 +86,7 @@
 
 🔎 **[Browse all my public repositories](https://github.com/Afnan-Ghoni-Brinto?tab=repositories)**
 
+<!--PROJECTS:END-->
 
 <br/>
 
