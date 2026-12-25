@@ -163,5 +163,4 @@
   **`Keep learning. Keep building. Keep improving.`**
 
 </div>
-
 <img src="assets/footer.svg" width="100%" alt=""/>
